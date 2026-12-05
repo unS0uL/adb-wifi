@@ -13,6 +13,13 @@ Turn it on for two hours and it turns itself off, so you do not have to remember
 - Controlled with a TV remote (D-pad), plain Android views, no libraries
 - ID: `app.adbwifi.control`, minSdk 21, targetSdk 28
 
+## Screenshot
+
+![ADB Wi-Fi main window](https://raw.githubusercontent.com/unS0uL/adb-wifi/screenshots/main-window.png)
+
+Main window on the tested Android 9 projector, enabled with "Start on boot: Always". The connect address, IP,
+MAC and serial number are blacked out. The image lives on the `screenshots` branch.
+
 ## Install
 
 Download `adbwifi-control.apk` from the Releases page, then run on your computer. You need one working adb
